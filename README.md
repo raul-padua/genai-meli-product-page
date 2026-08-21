@@ -1,6 +1,14 @@
-# GenAI Product Assistant Platform
+# GenAI E-commerce Product Assistant
 
-A comprehensive full-stack application demonstrating advanced GenAI capabilities with an e-commerce product detail page, featuring RAG-powered chat assistance and intelligent search functionality.
+A deployed full-stack GenAI shopping experience combining a MercadoLibre-inspired product page with RAG-grounded product Q&A, live product search, context-aware assistance, and a FastAPI/Next.js production architecture.
+
+> **Live application:** [Try the GenAI E-commerce Assistant](https://genai-evaluation.vercel.app/)
+>
+> **Portfolio project by [Raul Salles de Padua](https://www.linkedin.com/in/raulpadua)** — AI Engineering & Product Leader focused on production Agentic AI, AI agents, RAG, recommender systems, AI platforms, and measurable business impact.
+>
+> **Recruiter snapshot:** An end-to-end AI product demonstrating retrieval-augmented generation, semantic product search, source-aware answers, graceful no-key fallback behavior, typed frontend/backend integration, and automated API and RAG testing.
+>
+> **Keywords:** Generative AI · e-commerce AI · RAG · AI assistant · semantic search · recommendations · Next.js · FastAPI · LangChain · OpenAI · Vercel
 
 ## 🚀 Project Overview
 
